@@ -1,0 +1,100 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    background: rgba(255, 255, 255, 0.669);
+}
+
+header {
+    display: flex;
+    background: linear-gradient(rgb(0, 2, 62), rgb(28, 26, 130));
+    background-color: rgb(43, 57, 215);
+    color: rgb(4, 113, 159);
+    padding: 15px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(4, 113, 159);
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+div img {
+    border-color: black;
+    border: 20px;
+    border-radius: 20px;
+}
+
+div a {
+    display: block;
+    margin-top: 15px;
+    color: black;
+}
+
+.lugares {
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.lugares2 {
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.card a:hover {
+    transform: scale(1.1);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: "header header " "body main " "footer footer ";
+    gap: 10px;
+}
+
+.header {
+    grid-area: header;
+}
+
+.menu {
+    grid-area: body;
+}
+
+.main {
+    grid-area: main;
+}
+
+.footer {
+    grid-area: footer;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat (1, 1fr);
+    gap: 10px;
+}
+
+@media ( max-width: 768px) {
+    .grid-container {
+        grid-template-columns: repeat (2, 1fr);
+    }
+}
+
+@media ( max-width: 480px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
